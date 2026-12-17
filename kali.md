@@ -4,3 +4,8 @@
 
 exit kali: ```exit```  
 in kali: ```sudo docker start -ai kali-term```
+
+---
+
+```find /usr/lib/llvm-21 -type l -delete```  
+```rm -rf ~/.msf4/bootsnap* && msfconsole```
